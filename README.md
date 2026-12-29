@@ -1,33 +1,41 @@
-# Néstor Joseph Martínez Cruz
+# Néstor Joséph Martínez Cruz
 
-Estudiante de Ingeniería en Sistemas | Desarrollo de software
+**Estudiante de Ingeniería en Sistemas | Infraestructura, Cloud y TI**  
+📍 Guatemala · 📫 [nestormartinezjc@gmail.com](mailto:nestormartinezjc@gmail.com)
 
-## Sobre mí
+Estudiante de Ingeniería en Sistemas (8 semestres aprobados) enfocado en infraestructura en la nube, contenedores, automatización, seguridad y bases de datos. Implemento entornos reproducibles con infraestructura como código (IaC), pipelines CI/CD, observabilidad y pruebas automatizadas, combinando trabajo en equipo, resiliencia e integración de IA con validación técnica propia.
 
-Estudiante de octavo semestre de Ingeniería en Sistemas en la Universidad Mariano Gálvez. Me interesan el desarrollo de software, las bases de datos y las redes. Uso herramientas de inteligencia artificial para agilizar la programación y la depuración, y trabajo en equipo bajo metodologías ágiles como Scrum y XP.
+---
 
-  ## Proyectos
+## Proyectos Destacados
 
-  - [Sistema de Nómina](https://github.com/nmartinezc4-glitch/proyecto-nomina-portafolio): módulo de nómina de un ERP académico, en equipo, con React, Node.js y Oracle. En desarrollo.
-  - [Compilador HiSK](https://github.com/nmartinezc4-glitch/compilador-hisk): analizador léxico y sintáctico de un lenguaje propio, en Java con JFlex y CUP.
-  - [Ejercicios de PHP](https://github.com/nmartinezc4-glitch/ejercicios-php): ejercicios con HTML, CSS, PHP y MySQL.
-- **[Sistema Académico](https://github.com/nmartinezc4-glitch/sistema-academico-symfony)** — Gestión académica universitaria con Symfony, PHP y PostgreSQL: pensums, inscripciones, ingreso de notas y reportes en PDF y Excel. Proyecto final del curso Desarrollo Web (UMG), en equipo.
+### 1. [Infraestructura y DevOps para Sistema Académico](https://github.com/nmartinezc4-glitch/academic-system-aws-infra)
+*Responsable de Infraestructura y DevOps | Entorno Symfony y PostgreSQL (nov–dic 2026)*
+- **AWS + OpenTofu (IaC):** Entorno sin puertos de entrada (EC2, ECR, S3, IAM, Systems Manager Session Manager) con 17 recursos efímeros, reconstruido desde clon limpio en ~9 min y destruido en 38 s.
+- **Seguridad en CI/CD:** Pipeline en GitHub Actions (3 jobs) con Trivy, gitleaks y validación de OpenTofu, comprobando los controles mediante fallos provocados.
+- **Contenedores y Base de Datos:** Docker Compose con roles PostgreSQL de mínimo privilegio, pruebas negativas y respaldo/restauración verificados.
+- **Observabilidad:** Monitoreo como código con Prometheus y Grafana.
 
-## Tecnologías
+### 2. Asistente RAG sobre Corpus Jurídico Ficticio *(En desarrollo — repositorio privado)*
+*Proyecto personal*
+- **Núcleo y Búsqueda Vectorial:** Desarrollado en Python con búsqueda semántica en PostgreSQL (`pgvector`) y clientes HTTP propios hacia Ollama y Groq.
+- **Seguridad y Calidad:** Salida estructurada estricta (`json_schema`), validación programática de citas, auditoría con hash `SHA-256` sin almacenar consultas en texto plano y 147 pruebas unitarias automatizadas.
 
-- Desarrollo: PHP, JavaScript, React, Node.js, Java, HTML y CSS
-- Bases de datos: SQL, MySQL, Oracle y SQL Server, con MySQL Workbench y Oracle SQL Developer
-- Redes: direccionamiento con VLSM y configuración básica de routers Cisco en Packet Tracer
-- Sistemas y virtualización: Linux, Windows, SSH, VMware, VirtualBox, XAMPP y LAMP
-- Monitoreo: Prometheus y Grafana
-- Análisis y diseño: UML, casos de uso, diagramas entidad-relación, historias de usuario, ERS y documentación
-- Herramientas: Git, GitHub, Visual Studio Code, Visual Studio, NetBeans, Postman, Jira, Trello, draw.io, Lucidchart y Figma
-- IA aplicada al desarrollo: Antigravity, Claude y Gemini
+---
 
-## Certificaciones
+## Habilidades
 
-- Fortinet NSE 1 Certified in Cybersecurity, 2026
+- **Cloud, Contenedores y DevOps:** AWS (EC2, ECR, S3, IAM, Systems Manager, Budgets), OpenTofu (IaC), Docker, Docker Compose, GitHub Actions (CI/CD), GHCR
+- **Seguridad, Monitoreo y Redes:** Trivy, gitleaks, Prometheus, Grafana, IPv4 (VLSM), configuración básica de routers Cisco (Packet Tracer)
+- **Sistemas y Virtualización:** Linux (Ubuntu, WSL2, Oracle Linux, Fedora), Windows, Bash, Nginx, SSH, VirtualBox, VMware
+- **Programación y Bases de Datos:** Python, PostgreSQL (`pgvector`), SQL, MySQL, Oracle, SQL Server, JavaScript, PHP, Java, C#, C++, HTML/CSS
+- **Herramientas, Metodologías e IA:** Git, GitHub, Scrum, XP, UML, Postman, Jira, Trello, Figma; desarrollo y validación asistidos por IA (Claude, Gemini)
+- **Competencias profesionales:** Trabajo en equipo, resiliencia, resolución de problemas, atención al detalle y cumplimiento de plazos
 
-## Contacto
+---
 
-- Correo: nestormartinezjc@gmail.com
+## Certificaciones y Formación
+
+- **Fortinet NSE 1, NSE 2 y NSE 3 Certified in Cybersecurity** *(oct 2026 – oct 2028)*
+- **Formación 2026:** Fortinet *(Cybersecurity & Cloud Fundamentals, NGFW, Threat Landscape)* · Cisco Networking Academy *(Introducción a Ciberseguridad, Direccionamiento de Red)* · HPE/Juniper *(Open Learning - Cloud Associate JNCIA-Cloud, curso completado)*
+- **Idiomas:** Español (nativo) · Inglés (intermedio A2–B1) · Italiano (intermedio)
