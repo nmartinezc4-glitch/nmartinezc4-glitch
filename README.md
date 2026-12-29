@@ -3,7 +3,7 @@
 **Estudiante de Ingeniería en Sistemas | Infraestructura, Cloud y TI**  
 📍 Guatemala · 📫 [nestormartinezjc@gmail.com](mailto:nestormartinezjc@gmail.com)
 
-Estudiante de Ingeniería en Sistemas (8 semestres aprobados) enfocado en infraestructura en la nube, contenedores, automatización, seguridad y bases de datos. Implemento entornos reproducibles con infraestructura como código (IaC), pipelines CI/CD, observabilidad y pruebas automatizadas, combinando trabajo en equipo, resiliencia e integración de IA con validación técnica propia.
+Estudiante de Ingeniería en Sistemas enfocado en infraestructura en la nube, contenedores, automatización, seguridad y bases de datos. Implemento entornos reproducibles con infraestructura como código (IaC), pipelines CI/CD, observabilidad y pruebas automatizadas, combinando trabajo en equipo, resiliencia e integración de IA con validación técnica propia.
 
 ---
 
